@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    color-scheme: light;
+    --background: 0 0% 100%;
+    --foreground: 150 8% 10%;
+    --card: 0 0% 100%;
+    --card-foreground: 150 8% 10%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 150 8% 10%;
+    --primary: 153 63% 28%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 150 8% 96%;
+    --secondary-foreground: 150 8% 10%;
+    --muted: 150 8% 97%;
+    --muted-foreground: 150 3% 43%;
+    --accent: 150 8% 96%;
+    --accent-foreground: 150 8% 10%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 150 7% 89%;
+    --input: 150 7% 84%;
+    --ring: 153 63% 28%;
+    --radius: 0.5rem;
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 153 63% 28%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 153 63% 28%;
+  }
+
+}
+
+.host-dashboard :is(button, a, [role="tab"], [role="tabpanel"]):focus {
+  outline: none;
+  box-shadow: none;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
