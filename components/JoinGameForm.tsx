@@ -22,7 +22,7 @@ export function JoinGameForm() {
   return (
     <form onSubmit={handleSubmit} noValidate>
       <label htmlFor="game-code" className="sr-only">Game code</label>
-      <div className="flex flex-col gap-2.5">
+      <div className="flex flex-col gap-2.5 sm:flex-row">
         <input
           id="game-code"
           name="code"
@@ -36,12 +36,12 @@ export function JoinGameForm() {
             setCode(event.target.value.toUpperCase().replace(/[^A-Z0-9]/g, ""))
             setError("")
           }}
-          placeholder="Enter code"
+          placeholder="Enter 6-character code"
           aria-invalid={!!error}
           aria-describedby={error ? "game-code-error" : undefined}
-          className="h-14 w-full min-w-0 shrink-0 rounded-md border border-input bg-white px-4 font-mono text-base tracking-[0.15em] transition-colors placeholder:font-sans placeholder:tracking-normal placeholder:text-muted-foreground/80 hover:border-foreground/30 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/15"
+          className="h-12 w-full min-w-0 sm:flex-1 rounded-md border border-input bg-white px-4 font-mono text-base tracking-[0.18em] transition-colors placeholder:font-sans placeholder:tracking-normal placeholder:text-muted-foreground/80 hover:border-foreground/30 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/15"
         />
-        <Button type="submit" size="lg" className="h-14 shrink-0 gap-4 px-6">
+        <Button type="submit" size="lg" className="h-12 shrink-0 px-7 text-base">
           Join
         </Button>
       </div>

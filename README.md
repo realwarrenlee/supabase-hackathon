@@ -6,11 +6,101 @@ Mindread is a browser-based party game built for Supabase Builder Day. A host pr
 
 Players join with a six-character game code or QR code, choose a nickname and emoji avatar, and play on their own devices without creating an account.
 
-## Gameplay preview
+## Screenshots
+
+### Host dashboard
+
+Manage games, filter drafts and published games, and return to recent games from the sidebar.
+
+![Mindread host dashboard showing a published game, status filters, and editing actions](public/screenshots/laptop/12-dashboard.png)
+
+### Winners’ podium
+
+Celebrate the top three players with their avatars, final scores, medals, and confetti.
+
+![Final results with Alex in first place, Maya in second, and Kai in third on the winners’ podium](public/screenshots/laptop/11-final-results.png)
+
+### Player gameplay
 
 | Read the prompt | Make your guess | See the reveal |
 | --- | --- | --- |
 | <img src="public/screenshots/phone/03-question-1.png" alt="A timed question asking for ChatGPT's favourite Singapore dish, with four answer choices" width="240"> | <img src="public/screenshots/phone/04-answer-submitted.png" alt="Answer submitted confirmation while waiting for results" width="240"> | <img src="public/screenshots/phone/05-results-1-alex.png" alt="Correct answer result awarding 957 points" width="240"> |
+
+<details>
+<summary>Host walkthrough: authoring, publishing, live play, and analytics</summary>
+
+#### Create questions
+
+Write a prompt, enter four answer options, select the correct response, and set a timer.
+
+![Question editor with a prompt, answer choices, correct-answer selection, and timer settings](public/screenshots/laptop/01-question-editor.png)
+
+#### Publish and share
+
+Publish the game to share its join code, link, and QR code, then start a session.
+
+![Published game with five questions, join code, QR code, shareable link, and session controls](public/screenshots/laptop/05-published-game.png)
+
+#### Welcome players
+
+Watch players arrive in the lobby before starting the game.
+
+![Host lobby showing the join code, QR code, and three connected participants](public/screenshots/laptop/06-lobby.png)
+
+#### Present the question
+
+Display the prompt and answer choices while the timer runs and players respond.
+
+![Live presenter screen displaying a timed question and four possible answers](public/screenshots/laptop/08-question-1.png)
+
+#### Reveal the answer
+
+Show the correct response and how players voted.
+
+![Question results showing the correct answer and the response distribution](public/screenshots/laptop/09-results-1.png)
+
+#### Follow the rankings
+
+Show the standings between rounds before revealing the final podium.
+
+![Host leaderboard ranking Alex, Maya, and Kai by their scores](public/screenshots/laptop/10-leaderboard-5.png)
+
+#### Review session analytics
+
+Review answer distributions and response times, then export the results.
+
+![Session analytics showing question-by-question response distributions and CSV export controls](public/screenshots/laptop/13-session-analytics.png)
+
+</details>
+
+<details>
+<summary>Player walkthrough: joining, rankings, and final results</summary>
+
+#### Join from a phone
+
+Enter the host’s game code, then choose a nickname and emoji avatar.
+
+| Enter the code | Choose a nickname and avatar |
+| --- | --- |
+| <img src="public/screenshots/phone/00-enter-game-code.png" alt="Mobile game-code entry form" width="240"> | <img src="public/screenshots/phone/01-choose-nickname.png" alt="Player joining as Alex with a lion avatar" width="240"> |
+
+#### See the standings
+
+The leaderboard highlights the player’s own position. After the session ends, a personal results screen shows their final rank and total score.
+
+| Live leaderboard | Game finished |
+| --- | --- |
+| <img src="public/screenshots/phone/06-leaderboard-5.png" alt="Mobile leaderboard highlighting Alex’s first-place position" width="240"> | <img src="public/screenshots/phone/08-game-finished.png" alt="Alex’s game-finished screen with first-place rank, 4,791 points, and a Play Again button" width="240"> |
+
+#### Finalists’ results
+
+Each finalist sees their own row highlighted in the final leaderboard.
+
+| First place: Alex | Second place: Maya | Third place: Kai |
+| --- | --- | --- |
+| <img src="public/screenshots/phone/07-final-alex.png" alt="Final leaderboard highlighting Alex in first place with 4,791 points" width="240"> | <img src="public/screenshots/phone/07-final-maya.png" alt="Final leaderboard highlighting Maya in second place with 2,882 points" width="240"> | <img src="public/screenshots/phone/07-final-kai.png" alt="Final leaderboard highlighting Kai in third place with 1,930 points" width="240"> |
+
+</details>
 
 ## Quick preview
 
